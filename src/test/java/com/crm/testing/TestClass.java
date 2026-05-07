@@ -13,7 +13,7 @@ public class TestClass  extends BaseClass{
 	
 	@Test
 	public void TestCase() throws IOException {
-		
+		System.out.println("Test method");
 	}
 
 }
